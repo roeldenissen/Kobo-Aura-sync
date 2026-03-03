@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# rclone config (bevat OAuth tokens - NOOIT committen!)
+rclone.conf
+*.conf
+
+# Logs
+*.log
+*.log.old
+
+# OS
+.DS_Store
+Thumbs.db
